@@ -1,0 +1,6 @@
+1. Crear una página nueva llamada sucursales.html
+2. Utilizar el css de Bootrstrap
+3. Agregar un título a la página
+4. Agregar un párrafo y una imagen en el archivo
+5. Agregar una barra de Navegación en la página repaso.html
+6. Cambiar los códigos para que las dos barras de navegación funcionen correctamente, la de index.html y la de repaso.html
